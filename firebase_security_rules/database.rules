@@ -1,0 +1,41 @@
+{
+  "rules": {
+    // Delivery live locations
+    "delivery_locations": {
+      "$deliveryId": {
+        ".read": true,
+        ".write": "auth != null && (auth.uid === $deliveryId || root.child('users_admin_v1').child(auth.uid).exists())",
+        ".validate": "newData.hasChildren(['lat', 'lng', 'lastUpdated', 'orderId', 'isOnline'])",
+        "lat": {
+          ".validate": "newData.isNumber() && newData.val() >= -90 && newData.val() <= 90"
+        },
+        "lng": {
+          ".validate": "newData.isNumber() && newData.val() >= -180 && newData.val() <= 180"
+        },
+        "lastUpdated": {
+          ".validate": "newData.isNumber()"
+        },
+        "orderId": {
+          ".validate": "newData.isString()"
+        },
+        "isOnline": {
+          ".validate": "newData.isBoolean()"
+        }
+      }
+    },
+    
+    // Active orders tracking (for real-time updates)
+    "active_orders": {
+      "$orderId": {
+        ".read": "auth != null",
+        ".write": "auth != null"
+      }
+    },
+    
+    // Deny all other paths
+    "$other": {
+      ".read": false,
+      ".write": false
+    }
+  }
+}

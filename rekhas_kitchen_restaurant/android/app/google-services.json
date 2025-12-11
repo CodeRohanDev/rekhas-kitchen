@@ -1,0 +1,97 @@
+{
+  "project_info": {
+    "project_number": "476005146825",
+    "project_id": "rekhas-kitchen",
+    "storage_bucket": "rekhas-kitchen.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:476005146825:android:cd19dc44e7ab619c6fed18",
+        "android_client_info": {
+          "package_name": "com.hostspica.rekhasdelivery"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "476005146825-5l1404i6drncg8uqo8c6hpjhb9oninoc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSxunHsvVFQL6sVeeUR7n5BeWHb-cLWe0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "476005146825-5l1404i6drncg8uqo8c6hpjhb9oninoc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:476005146825:android:b1e0d544a273fc206fed18",
+        "android_client_info": {
+          "package_name": "com.hostspica.rekhaskitchen"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "476005146825-5l1404i6drncg8uqo8c6hpjhb9oninoc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSxunHsvVFQL6sVeeUR7n5BeWHb-cLWe0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "476005146825-5l1404i6drncg8uqo8c6hpjhb9oninoc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:476005146825:android:f61d29ee578d78ad6fed18",
+        "android_client_info": {
+          "package_name": "com.hostspica.rekhasrestaurant"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "476005146825-5l1404i6drncg8uqo8c6hpjhb9oninoc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSxunHsvVFQL6sVeeUR7n5BeWHb-cLWe0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "476005146825-5l1404i6drncg8uqo8c6hpjhb9oninoc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

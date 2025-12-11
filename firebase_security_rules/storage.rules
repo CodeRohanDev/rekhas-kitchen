@@ -1,0 +1,52 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    
+    // User profile images - v1/users/{userId}/{filename}
+    match /v1/users/{userId}/{filename} {
+      allow read: if true;
+      allow write: if request.auth != null 
+                   && request.auth.uid == userId 
+                   && request.resource.size < 5 * 1024 * 1024
+                   && request.resource.contentType.matches('image/.*');
+    }
+    
+    // Outlet images - v1/outlets/{outletId}/{filename}
+    match /v1/outlets/{outletId}/{filename} {
+      allow read: if true;
+      allow write: if request.auth != null
+                   && request.resource.size < 5 * 1024 * 1024
+                   && request.resource.contentType.matches('image/.*');
+    }
+    
+    // Menu item images - v1/menu/items/{itemId}
+    match /v1/menu/items/{itemId} {
+      allow read: if true;
+      allow write: if request.auth != null
+                   && request.resource.size < 5 * 1024 * 1024
+                   && request.resource.contentType.matches('image/.*');
+    }
+    
+    // Review images - v1/reviews/{reviewId}/{imageId}
+    match /v1/reviews/{reviewId}/{imageId} {
+      allow read: if true;
+      allow write: if request.auth != null
+                   && request.resource.size < 5 * 1024 * 1024
+                   && request.resource.contentType.matches('image/.*');
+    }
+    
+    // Temporary uploads - temp/{userId}/{fileName}
+    match /temp/{userId}/{fileName} {
+      allow read, write: if request.auth != null
+                         && request.auth.uid == userId
+                         && request.resource.size < 5 * 1024 * 1024
+                         && request.resource.contentType.matches('image/.*');
+    }
+    
+    // Admin uploads - admin/{allPaths}
+    match /admin/{allPaths=**} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+  }
+}
